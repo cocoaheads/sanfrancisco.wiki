@@ -19,3 +19,4 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Dan Weeks - @danimal - Engineer @ ngmoco
 * Sam Soffes - [@samsoffes](http://twitter.com/samsoffes)
 * Bicky Bhullar - [@BickyBhullar](http://twitter.com/bickybhullar)
+* Mike Woodworth - @vexed - Mac developer, video software
