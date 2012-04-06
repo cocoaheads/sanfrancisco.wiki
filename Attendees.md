@@ -5,3 +5,4 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Patrick B. Gibson - @patr1ck
 * Anne K. Halsall - @annekate - Product designer & developer @ Quora
 * Jordan Kay - @jordanekay - iOS engineer @ Twitter
+* Andrea Longo - @feorlen - sometime iOS hobbyist, C++ dev
