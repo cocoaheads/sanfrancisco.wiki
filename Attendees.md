@@ -13,3 +13,4 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Brian Dittmer - @bdittmer - iOS engineer @ Wiseview Research
 * Christopher Bowns - @cbowns - iOS engineer
 * Justin Williams - @justin bieber - Mac and iOS developer
+* Chris Kau - @chriskau - iOS engineer @ IBM Research
