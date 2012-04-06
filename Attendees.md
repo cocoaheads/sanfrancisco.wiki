@@ -6,3 +6,4 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Anne K. Halsall - @annekate - Product designer & developer @ Quora
 * Jordan Kay - @jordanekay - iOS engineer @ Twitter
 * Andrea Longo - @feorlen - sometime iOS hobbyist, C++ dev
+* Kelan Champagne - @kelan - Mac developer at @found
