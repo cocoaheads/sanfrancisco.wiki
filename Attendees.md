@@ -4,3 +4,4 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Colin Barrett - @cbarrett - NSCoder Night SF organizer
 * Patrick B. Gibson - @patr1ck
 * Anne K. Halsall - @annekate - Product designer & developer @ Quora
+* Jordan Kay - @jordanekay - iOS engineer @ Twitter
