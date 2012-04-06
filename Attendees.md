@@ -16,4 +16,4 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Chris Kau - @chriskau - iOS engineer @ IBM Research
 * Josh Bleecher Snyder - josharian on twitter, gmail, etc. - iOS engineer @ card.io
 * Joe Ricioppo - @joericioppo
-* Dan Weeks - @danimal
+* Dan Weeks - @danimal - Engineer @ ngmoco
