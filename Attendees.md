@@ -2,3 +2,4 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 
 * Jonathan Wight - @schwa - initial organiser of this chapter, http://toxicsoftware.com/
 * Colin Barrett - @cbarrett - NSCoder Night SF organizer
+* Patrick B. Gibson - @patr1ck
