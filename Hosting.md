@@ -1,0 +1,1 @@
+If you're interested in hosting a Cocoaheads meeting add yourself to this wiki page, with contact info (just a twitter username is enough) and some information about the location (neighbourhood, maximum capacity, any other info you think is necessary):
