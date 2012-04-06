@@ -12,3 +12,4 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Mike Cohen - @mike3k - iOS developer @ Bionic Panda Games
 * Brian Dittmer - @bdittmer - iOS engineer @ Wiseview Research
 * Christopher Bowns - @cbowns - iOS engineer
+* Justin Williams - @justin bieber - Mac and iOS developer
