@@ -1,1 +1,3 @@
 If you're interested in attending Cocoaheads add yourself to this wiki page, with contact info (just a twitter username is enough) and any information about yourself you wish to share:
+
+* Jonathan Wight - @schwa - initial organiser of this chapter, http://toxicsoftware.com/
