@@ -7,4 +7,4 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Jordan Kay - @jordanekay - iOS engineer @ Twitter
 * Andrea Longo - @feorlen - sometime iOS hobbyist, C++ dev
 * Kelan Champagne - @kelan - Mac developer at @found
-* Eric ALlen - @ericpallen - iOS developer @ 2bkco
+* Eric Allen - @ericpallen - iOS developer @ 2bkco
