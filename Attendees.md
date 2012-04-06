@@ -9,3 +9,4 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Kelan Champagne - @kelan - Mac developer at @found
 * Eric Allen - @ericpallen - iOS developer @ 2bkco
 * Jason Moore - @jasontm - iOS engineer @ Twitter
+* Mike Cohen - @mike3k - iOS developer @ Bionic Panda Games
