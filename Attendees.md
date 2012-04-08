@@ -23,3 +23,4 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Sanjay Madan - @sfsam
 * Andrew Pontious - @apontious - iOS developer
 * Yu-Wei Chang - @appIeway - iOS app developer
+* Jeff Wear - @wear_here - iOS engineer @ Inkling
