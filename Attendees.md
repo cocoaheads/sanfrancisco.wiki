@@ -27,3 +27,4 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Sean P. O'Brien - @obriensp - Engineer @ MacRabbit
 * Kelvin Kakugawa - [@kelvin](http://twitter.com/kelvin)
 * Michelle Sintov - @msintov - iOS developer
+* Avi Itskovich - [@aitskovi](http://twitter.com/aitskovi)
