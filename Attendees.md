@@ -28,3 +28,4 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Kelvin Kakugawa - [@kelvin](http://twitter.com/kelvin)
 * Michelle Sintov - @msintov - iOS developer
 * Avi Itskovich - [@aitskovi](http://twitter.com/aitskovi)
+* Kevin Smith - [@kvnsmth](http://twitter.com/kvnsmth)
