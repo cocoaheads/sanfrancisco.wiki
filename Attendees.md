@@ -29,4 +29,4 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Michelle Sintov - @msintov - iOS developer
 * Avi Itskovich - [@aitskovi](http://twitter.com/aitskovi)
 * Kevin Smith - [@kvnsmth](http://twitter.com/kvnsmth)
-* Vincent Bellet - @vbellet - iOS and Mac Developer
+* Vincent Bellet - [@vbellet](http://twitter.com/vbellet) - iOS and Mac Developer
