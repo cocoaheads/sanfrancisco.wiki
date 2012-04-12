@@ -11,8 +11,8 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Jason Moore - @jasontm - iOS engineer @ Twitter
 * Mike Cohen - @mike3k - iOS developer @ Bionic Panda Games
 * Brian Dittmer - @bdittmer - iOS engineer @ Wiseview Research
-* Christopher Bowns - @cbowns - iOS engineer
-* Justin Williams - @justin bieber - Mac and iOS developer
+* Christopher Bowns - [@cbowns](http://twitter.com/cbowns) - independent iOS engineer
+* Justin Williams - @justin - Mac and iOS developer
 * Chris Kau - @chriskau - iOS engineer @ IBM Research
 * Josh Bleecher Snyder - josharian on twitter, gmail, etc. - iOS engineer @ card.io
 * Joe Ricioppo - @joericioppo
