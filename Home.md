@@ -1,6 +1,6 @@
 Welcome to the Cocoaheads-SF wiki!
 
-See http://cocoaheads.org for information about the cocoaheads organisation
+See [cocoaheads.org](http://cocoaheads.org) for information about the cocoaheads organisation
 
 * [[Attendees]] -- add yourself to this list if you plan on attending (optional: but will help us estimate interest)
 * [[Presenters]] -- add yourself to this list if you want to speak about a topic during Cocoaheads
