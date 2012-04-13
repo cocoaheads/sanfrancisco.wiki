@@ -31,3 +31,4 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Kevin Smith - [@kvnsmth](http://twitter.com/kvnsmth)
 * Vincent Bellet - [@vbellet](http://twitter.com/vbellet) - iOS and Mac Developer
 * Mattt Thompson - [@mattt](http://twitter.com/mattt)
+* Thomas Winkler - [@winki](http://twitter.com/winki) - iOS Engineer
