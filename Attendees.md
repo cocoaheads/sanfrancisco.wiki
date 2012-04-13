@@ -33,3 +33,4 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Mattt Thompson - [@mattt](http://twitter.com/mattt)
 * Thomas Winkler - [@winki](http://twitter.com/winki) - iOS Engineer
 * Aditya Herlambang - [@aditya_herlamba](http://twitter.com/aditya_herlamba) - iOS Developer
+* Simon Feryn - [@SimonFeryn](http://twitter.com/SimonFeryn) - iOS Developer @ Jelli
