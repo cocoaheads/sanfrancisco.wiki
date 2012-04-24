@@ -1,1 +1,0 @@
-We'll be organising meetings on the 2nd Thursday of every month. The first meeting is tentatively scheduled for May 10th 2012 at the Synthetic (Hipstamatic) Offices in SOMA (will post exact date and location information when it is confirmed).
