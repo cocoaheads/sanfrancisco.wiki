@@ -4,4 +4,4 @@ The first meeting of the Cocoaheads/San Francisco will be Thursday May 10th from
 
 The speaker will be Patrick B. Gibson - [@patr1ck](http://twitter.com/patr1ck), Staff Engineer at [Tilde, Inc](http://tilde.io) who will be speaking about "Using OpenGL to perform real-time CoreImage effects in iOS apps."
 
-There will be pizza & beer available. Space is limited to around 20 folks.
+There will be pizza & beer available. Space is limited to around 20-25 people, please sign up on the [[Attendees]] page so we have some idea how many people will be attending.
