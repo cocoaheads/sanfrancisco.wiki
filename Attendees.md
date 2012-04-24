@@ -40,3 +40,4 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Rick Harrison - [@rickharrison](http://twitter.com/rickharrison) - iOS engineer @ Sincerely
 * Matt Jarjoura - [@jarjar2k7](http://twitter.com/jarjar2k7) - iOS and Rails engineer
 * Matt Herzog - [@protozog](http://twitter.com/protozog) - iOS engineer @ Sincerely
+* Joe Workman - [@joeworkman](http://twitter.com/joeworkman) - Indie Mac Dev
