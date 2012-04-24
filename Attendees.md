@@ -37,3 +37,4 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Andy Arvanitis - [@andyarvanitis](http://twitter.com/andyarvanitis)
 * Andy Mroczkowski - [@amrox](http://twitter.com/amrox) - iOS engineer, co-founder @ MindSnacks
 * Javier Soto [@JaviSoto](http://twitter.com/JaviSoto) - iOS engineer @ MindSnacks
+* Rick Harrison - [@rickharrison](http://twitter.com/rickharrison) - iOS engineer @ Sincerely
