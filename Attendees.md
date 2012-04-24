@@ -41,3 +41,4 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Matt Jarjoura - [@jarjar2k7](http://twitter.com/jarjar2k7) - iOS and Rails engineer
 * Matt Herzog - [@protozog](http://twitter.com/protozog) - iOS engineer @ Sincerely
 * Joe Workman - [@joeworkman](http://twitter.com/joeworkman) - Indie Mac Dev
+* Scott Tran [@scott_tran](http://twitter.com/scott_tran) - iOS Dev @ Hot Studio
