@@ -43,3 +43,4 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Joe Workman - [@joeworkman](http://twitter.com/joeworkman) - Indie Mac Dev
 * Scott Tran [@scott_tran](http://twitter.com/scott_tran) - iOS Dev @ Hot Studio
 * Jarod Luebbert [@jarodl](http://twitter.com/jarodl) - iOS Engineer @ MindSnacks
+* Scott Kyle [@appden](http://twitter.com/appden)
