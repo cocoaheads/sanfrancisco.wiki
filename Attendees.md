@@ -45,3 +45,4 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Jarod Luebbert [@jarodl](http://twitter.com/jarodl) - iOS Engineer @ MindSnacks
 * Scott Kyle [@appden](http://twitter.com/appden)
 * Mark Kirk [@postmodjackass](http://twitter.com/postmodjackass)
+* Todd Fincannon [@toddfincannon](http://twitter.com/toddfincannon)
