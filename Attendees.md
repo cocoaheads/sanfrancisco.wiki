@@ -46,3 +46,4 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Scott Kyle [@appden](http://twitter.com/appden)
 * Mark Kirk [@postmodjackass](http://twitter.com/postmodjackass)
 * Todd Fincannon [@toddfincannon](http://twitter.com/toddfincannon)
+* John Fox [@djembe](http://twitter.com/djembe) - Mac/iOS developer freelancer, creator of MemoryMiner
