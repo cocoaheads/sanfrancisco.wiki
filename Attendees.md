@@ -48,4 +48,5 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Todd Fincannon [@toddfincannon](http://twitter.com/toddfincannon)
 * John Fox [@djembe](http://twitter.com/djembe) - Mac/iOS freelance developer, creator of MemoryMiner http://memoryminer.com
 * James Graham [@jamgraham](http://twitter.com/jamgraham) - iOS Engineer @ Breezy
-* (48)
+* Richard Heard [@heardrwt](http://twitter.com/heardrwt) - iOS @ Batch
+* (49)
