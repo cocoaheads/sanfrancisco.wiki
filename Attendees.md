@@ -50,4 +50,5 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * James Graham [@jamgraham](http://twitter.com/jamgraham) - iOS Engineer @ Breezy
 * Richard Heard [@heardrwt](http://twitter.com/heardrwt) - iOS @ Batch
 * Sunil Varanasi [@sunilv_](http://twitter.com/sunilv_)
+* Matt Matteson [@mattmatt](http://twitter.com/mattmatt) - iOS @ Path
 * (50)
