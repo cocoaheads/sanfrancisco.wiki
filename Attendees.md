@@ -56,4 +56,5 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Sam Clay [@samuelclay](http://twitter.com/samuelclay) - iOS/Founder @ NewsBlur
 * Steven Ramkumar [@steveram](http://twitter.com/steveram) - iOS @ Snapguide
 * Tim Burks [@timburks](http://twitter.com/timburks)
-* (55)
+* James Martinez [@propelledjeans] (http://twitter.com/propelledjeans) - iOS @ Zazum
+* (56)
