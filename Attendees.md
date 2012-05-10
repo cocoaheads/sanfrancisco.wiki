@@ -58,4 +58,5 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Tim Burks [@timburks](http://twitter.com/timburks)
 * James Martinez [@propelledjeans] (http://twitter.com/propelledjeans) - iOS @ Zazum
 * Philip Goward [@philipjg] (http://twitter.com/philipjg) - founder, iOS & Mac developer, Smile
+* Tom Greany - @tewks - Head of API at Bump
 * (58)
