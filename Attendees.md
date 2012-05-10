@@ -65,4 +65,5 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Jason Jardim [@jayjardim](http://twitter.com/jayjardim) - iOS Life360
 * Alex Haro - iOS Life360
 * Kevin Almanza - iOS Life360
-* (62)
+* MacRae Linton [@macrael](http://twitter.com/macrael) - iOS/Mac/Rails dev.
+* (63)
