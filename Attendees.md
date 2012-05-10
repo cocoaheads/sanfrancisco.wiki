@@ -57,4 +57,5 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Steven Ramkumar [@steveram](http://twitter.com/steveram) - iOS @ Snapguide
 * Tim Burks [@timburks](http://twitter.com/timburks)
 * James Martinez [@propelledjeans] (http://twitter.com/propelledjeans) - iOS @ Zazum
-* (56)
+* Philip Goward [@philipjg] (http://twitter.com/philipjg) - founder, iOS & Mac developer, Smile
+* (58)
