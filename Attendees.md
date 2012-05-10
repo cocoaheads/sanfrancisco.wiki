@@ -48,7 +48,7 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Mark Kirk [@postmodjackass](http://twitter.com/postmodjackass)
 * Todd Fincannon [@toddfincannon](http://twitter.com/toddfincannon)
 * John Fox [@djembe](http://twitter.com/djembe) - Mac/iOS freelance developer, creator of MemoryMiner http://memoryminer.com
-* James Graham [@jamgraham](http://twitter.com/jamgraham) - iOS Engineer @ Breezy
+* James Graham [@jamgraham](http://twitter.com/jamgraham) - iOS and Rails Engineer @ Breezy
 * Richard Heard [@heardrwt](http://twitter.com/heardrwt) - iOS @ Batch
 * Sunil Varanasi [@sunilv_](http://twitter.com/sunilv_)
 * Matt Matteson [@mattmatt](http://twitter.com/mattmatt) - iOS @ Path
