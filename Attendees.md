@@ -62,4 +62,4 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Zac White [@zacwhite](http://twitter.com/zacwhite) - iOS/Co-Founder @ [Velos Mobile](http://velosmobile.com/)
 * Shane Vitarana [@shanev](http://twitter.com/shanev) - iOS/node.js/Founder @ [CrimsonJet](http://shanesbrain.net/)
 * Josh Avant [@joshavant](http://twitter.com/joshavant) - iOS/Rails Freelancer
-* (58)
+* (59)
