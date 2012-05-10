@@ -55,4 +55,5 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Steve Derico [@stevederico](http://twitter.com/stevederico) iOS @ Bixby Apps
 * Sam Clay [@samuelclay](http://twitter.com/samuelclay) - iOS/Founder @ NewsBlur
 * Steven Ramkumar [@steveram](http://twitter.com/steveram) - iOS @ Snapguide
-* (54)
+* Tim Burks [@timburks](http://twitter.com/timburks)
+* (55)
