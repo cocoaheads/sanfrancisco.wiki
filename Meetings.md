@@ -1,10 +1,10 @@
-# Next Meeting
+## Next Meeting
 
 The next meeting date hasn't been decided due to overlap with WWDC in June. The next speaker hasn't been decided yet either. If you'd like to speak let me know by editing [[Presenters]] or by contacting me on twitter (@schwa) or email (jwight at mac).
 
-# Past Meetings
+## Past Meetings
 
-## Thursday, May 10th
+### Thursday, May 10th
 
 The first meeting of the Cocoaheads/San Francisco was Thursday May 10th from 7:30PM to 9:00PM at the "Haus of Hipstamatic":
 
