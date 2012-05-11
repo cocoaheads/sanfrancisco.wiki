@@ -1,7 +1,15 @@
-The first meeting of the Cocoaheads/San Francisco will be Thursday May 10th from 7:30PM to 9:00PM at the "Haus of Hipstamatic":
+# Next Meeting
+
+The next meeting date hasn't been decided due to overlap with WWDC in June. The next speaker hasn't been decided yet either. If you'd like to speak let me know by editing [[Presenters]] or by contacting me on twitter (@schwa) or email (jwight at mac).
+
+# Past Meetings
+
+## Thursday, May 10th
+
+The first meeting of the Cocoaheads/San Francisco was Thursday May 10th from 7:30PM to 9:00PM at the "Haus of Hipstamatic":
 
 [Synthethic, 74 Langton St, San Francisco, CA, 94103](http://maps.google.com/maps?f=q&q=74+Langton+St,+San+Francisco,+CA+94103+USA&ie=UTF8&om=1)
 
-The speaker will be Patrick B. Gibson - [@patr1ck](http://twitter.com/patr1ck), Staff Engineer at [Tilde, Inc](http://tilde.io) who will be speaking about "_Using OpenGL to perform real-time CoreImage effects in iOS apps_."
+The speaker was Patrick B. Gibson - [@patr1ck](http://twitter.com/patr1ck), Staff Engineer at [Tilde, Inc](http://tilde.io) who spoke about "_Using OpenGL to perform real-time CoreImage effects in iOS apps_."
 
-There will be pizza & beer available. Space is limited to around 20-25 people, please sign up on the [[Attendees]] page so we have some idea how many people will be attending.
+Slides from the talk are available: [http://speakerdeck.com/u/patr1ck/p/fast-image-manipulation](http://speakerdeck.com/u/patr1ck/p/fast-image-manipulation)
