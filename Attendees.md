@@ -49,7 +49,6 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * John Fox [@djembe](http://twitter.com/djembe) - Mac/iOS freelance developer, creator of MemoryMiner http://memoryminer.com
 * James Graham [@jamgraham](http://twitter.com/jamgraham) - iOS and Rails Engineer @ Breezy
 * Richard Heard [@heardrwt](http://twitter.com/heardrwt) - iOS @ Batch
-* Sunil Varanasi [@sunilv_](http://twitter.com/sunilv_)
 * Matt Matteson [@mattmatt](http://twitter.com/mattmatt) - iOS @ Path
 * Steve Derico [@stevederico](http://twitter.com/stevederico) iOS @ Bixby Apps
 * Sam Clay [@samuelclay](http://twitter.com/samuelclay) - iOS/Founder @ NewsBlur
@@ -66,4 +65,4 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Alex Haro - iOS Life360
 * Kevin Almanza - iOS Life360
 * MacRae Linton [@macrael](http://twitter.com/macrael) - iOS/Mac/Rails dev.
-* (63)
+* (62)
