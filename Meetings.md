@@ -13,4 +13,5 @@ The first meeting of the Cocoaheads/San Francisco was Thursday May 10th from 7:3
 The speaker was Patrick B. Gibson - [@patr1ck](http://twitter.com/patr1ck), Staff Engineer at [Tilde, Inc](http://tilde.io) who spoke about "_Using OpenGL to perform real-time CoreImage effects in iOS apps_."
 
 Slides from the talk are available: [http://speakerdeck.com/u/patr1ck/p/fast-image-manipulation](http://speakerdeck.com/u/patr1ck/p/fast-image-manipulation)
+
 Source code for the talk is available: [https://github.com/patr1ck/TLDCoreImageDemo](https://github.com/patr1ck/TLDCoreImageDemo)
