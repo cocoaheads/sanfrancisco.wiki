@@ -2,7 +2,7 @@ If you're interested in presenting at Cocoaheads add yourself to this wiki page,
 
 Planned:
 
-* Patrick B. Gibson - @patr1ck – Using OpenGL to perform real-time CoreImage effects in iOS apps.
+* Your name here!
 
 Future:
 
@@ -10,3 +10,7 @@ Future:
 * Justin Williams - @justin - I dunno yet, but I'll definitely do one.
 * Mattt Thompson - [@mattt](http://twitter.com/mattt) - "What AFNetworking Taught Me About Blocks, NSOperation, GCD, URL Loading, and the Obj-C Runtime"
 * Jason Harris - [@smeger](http://twitter.com/smeger) - "Bluetooth 4 LE and Cool Shizz You Can Do With It"
+
+Past:
+
+* Patrick B. Gibson - @patr1ck – Using OpenGL to perform real-time CoreImage effects in iOS apps.
