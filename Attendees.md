@@ -66,4 +66,5 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Kevin Almanza - iOS Life360
 * MacRae Linton [@macrael](http://twitter.com/macrael) - iOS/Mac/Rails dev.
 * Michael Shannon Potter [@LucasTizma](http://twitter.com/lucastizma) - iOS @ [Scan](http://scan.me)
-* (62)
+* Peter Boctor [@boctor](http://twitter.com/boctor) - iOS @ [Zaarly](http://zaarly.com)
+* (67)
