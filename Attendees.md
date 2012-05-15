@@ -67,4 +67,5 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * MacRae Linton [@macrael](http://twitter.com/macrael) - iOS/Mac/Rails dev.
 * Michael Shannon Potter [@LucasTizma](http://twitter.com/lucastizma) - iOS @ [Scan](http://scan.me)
 * Peter Boctor [@boctor](http://twitter.com/boctor) - iOS @ [Zaarly](http://zaarly.com)
-* (67)
+* Joseph Stein [@josephstein](http://twitter.com/josephstein) - iOS @ [DoubleDutch](http://doubledutch.me)
+* (68)
