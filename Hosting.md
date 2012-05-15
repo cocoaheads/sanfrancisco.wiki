@@ -2,3 +2,4 @@ If you're interested in hosting a Cocoaheads meeting add yourself to this wiki p
 
 * Synthetic Corp, SOMA (7th & Folsom), room for ~20-30 folks. Possibly free beer & food? (@schwa)
 * Wiseview Research, SOMA (329 Bryant), room for 10-20ish, free beer, projector, foos (@bdittmer)
+* Zaarly, SOMA (14 Mint Plaza), room for 20-30, projector, beer & food can be arranged :) ([@boctor](http://twitter.com/boctor))
