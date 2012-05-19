@@ -12,3 +12,5 @@ See [cocoaheads.org](http://cocoaheads.org) for information about the cocoaheads
 ## Other Pages
 
 * [[Recruiter-Policy]]
+
+## Follow the [@CocoaheadsSF](http://twitter.com/cocoaheadssf)
