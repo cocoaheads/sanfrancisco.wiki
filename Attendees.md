@@ -69,4 +69,5 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Peter Boctor [@boctor](http://twitter.com/boctor) - iOS @ [Zaarly](http://zaarly.com)
 * Joseph Stein [@josephstein](http://twitter.com/josephstein) - iOS @ [DoubleDutch](http://doubledutch.me)
 * Jonathan Sterling [@jonsterling](http://twitter.com/jonsterling) - iOS developer @ [Yardsale](http://www.getyardsale.com/)
-* (68)
+* Bill Williams [@asmallteapot](http://twitter.com/asmallteapot) - iOS developer @ [Velos Mobile](http://velosmobile.com/)
+* (69)
