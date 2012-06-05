@@ -2,7 +2,11 @@
 
 The next meeting is **Tuesday June 19th at 7:30PM** at the Hipstamatic offices. [Hipstamatic, 74 Langton St, San Francisco, CA, 94103](http://maps.google.com/maps?f=q&q=74+Langton+St,+San+Francisco,+CA+94103+USA&ie=UTF8&om=1). This is _not_ on the usual schedule due to conflicts with WWDC.
 
-The speaker hasn't been decided yet. If you'd like to speak let me know by editing [[Presenters]] or by contacting me on twitter (@schwa) or email (jwight at mac).
+Our speaker will be Mike Johnston [@mjohn5ton](http://twitter.com/mjohn5ton) - "Core Data with iCloud vs [Simperium](http://simperium.com/)"
+
+## Future meetings
+
+If you'd like to speak let me know by editing [[Presenters]] or by contacting me on twitter (@schwa) or email (jwight at mac).
 
 ## Past Meetings
 
