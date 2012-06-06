@@ -71,4 +71,5 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Jonathan Sterling [@jonsterling](http://twitter.com/jonsterling) - iOS developer @ [Yardsale](http://www.getyardsale.com/)
 * Bill Williams [@asmallteapot](http://twitter.com/asmallteapot) - iOS developer @ [Velos Mobile](http://velosmobile.com/)
 * Todd Huss [@thuss](http://twitter.com/thuss) - iOS/Co-founder @ [Two Bit Labs](http://twobitlabs.com)
+* Michael Critz [@mike_critz](http://twitter.com/mike_critz) - UI Designer for Web & Mobile
 * (70)
