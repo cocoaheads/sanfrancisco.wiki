@@ -73,4 +73,5 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 * Todd Huss [@thuss](http://twitter.com/thuss) - iOS/Co-founder @ [Two Bit Labs](http://twobitlabs.com)
 * Michael Critz [@mike_critz](http://twitter.com/mike_critz) - UI Designer for Web & Mobile
 * Michael Simmons [@macguitar](http://twitter.com/macguitar)
-* (73)
+* Ben Newhouse [@newhouseb](http://twitter.com/newhouseb) - iOS/Co-Founder @ Bubbli
+* (74)
