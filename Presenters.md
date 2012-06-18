@@ -12,7 +12,7 @@ If you're interested in presenting at Cocoaheads SF, add yourself to this wiki p
 * Jason Harris - [@smeger](http://twitter.com/smeger) - "Bluetooth 4 LE and Cool Shizz You Can Do With It"
 * Mike Johnston [@mjohn5ton](http://twitter.com/mjohn5ton) - "Core Data with iCloud vs Simperium: thoughts, feedback, etc."
 * Michael Simmons - [@macguitar](http://twitter.com/macguitar) - Creating And Maintaining Successful Apps"
-* Jon Sterling - [@jonsterling](http://tiwtter.com/jonsterling) - "Reactive Formlets for Cocoa Touch"
+* Jon Sterling - [@jonsterling](http://twitter.com/jonsterling) - "Reactive Formlets for Cocoa Touch"
 
 ### Past:
 
