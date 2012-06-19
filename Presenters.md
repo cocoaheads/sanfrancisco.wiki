@@ -16,7 +16,7 @@ If you're interested in presenting at Cocoaheads SF, add yourself to this wiki p
 * Jason Harris - [@smeger](http://twitter.com/smeger) - "Bluetooth 4 LE and Cool Shizz You Can Do With It"
 * Michael Simmons - [@macguitar](http://twitter.com/macguitar) - Creating And Maintaining Successful Apps"
 * Jon Sterling - [@jonsterling](http://twitter.com/jonsterling) - "Reactive Formlets for Cocoa Touch"
-* SDW - [@sdw](http://twitter.com/sdw) - " UI talk or something"
+* Sebastiaan de With - [@sdw](http://twitter.com/sdw) - " UI talk or something"
 
 ### Past:
 
