@@ -76,4 +76,5 @@ This is completely voluntary and should NOT be considered an RSVP page, but it i
 * Michael Critz [@mike_critz](http://twitter.com/mike_critz) - UI Designer for Web & Mobile
 * Michael Simmons [@macguitar](http://twitter.com/macguitar)
 * Ben Newhouse [@newhouseb](http://twitter.com/newhouseb) - iOS, co-founder@Bubbli, previously Monocle@Yelp
-* (74)
+* Brian Jeremy [@brianjeremy](http://twitter.com/brianjeremy) - Technology Director
+* (75)
