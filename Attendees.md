@@ -79,4 +79,5 @@ This is completely voluntary and should NOT be considered an RSVP page, but it i
 * Brian Jeremy [@brianjeremy](http://twitter.com/brianjeremy) - Technology Director
 * Glenn Sequeira [@gms](http://twitter.com/gms)
 * Andrew Pouliot [@andpoul](http://twitter.com/andpoul) - Designer/Developer [Darknoon](http://darknoon.com)
-* (77)
+* Erik Beeson [@erikbeeson](http://twitter.com/erikbeeson)
+* (78)
