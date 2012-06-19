@@ -18,6 +18,7 @@ If you're interested in presenting at Cocoaheads SF, add yourself to this wiki p
 * Jon Sterling - [@jonsterling](http://twitter.com/jonsterling) - "Reactive Formlets for Cocoa Touch"
 * Sebastiaan de With - [@sdw](http://twitter.com/sdw) - " UI talk or something"
 * Michelle Sintov - [@msintov](http://twitter.com/msintov) - "The Making of SF Climates"
+* Colin Barrett - [@cbarrett](http://twitter.com/cbarrett) - I'll come up with something dope. Might just be rapping for 45 minutes though.
 
 ### Past:
 
