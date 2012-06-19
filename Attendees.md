@@ -1,6 +1,8 @@
-If you're interested in attending Cocoaheads add yourself to this wiki page, with contact info (just a twitter username is enough) and any information about yourself you wish to share:
+If you're interested in attending Cocoaheads add yourself to this wiki page, with contact info (just a twitter username is enough) and any information about yourself you wish to share.
 
-* Jonathan Wight - @schwa - initial organiser of this chapter, http://toxicsoftware.com/
+This is completely voluntary and should NOT be considered an RSVP page, but it is handy to keep track of attendees.
+
+* Jonathan Wight - [@schwa](http://twitter.com/schwa) - initial organiser of this chapter, [toxicsoftware.com](http://toxicsoftware.com/)
 * Colin Barrett - @cbarrett - NSCoder Night SF organizer
 * Patrick B. Gibson - @patr1ck - Staff Engineer @ Tilde Inc.
 * Anne K. Halsall - @annekate - Product designer & iOS developer @ Quora
