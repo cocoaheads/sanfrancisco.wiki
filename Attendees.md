@@ -80,4 +80,5 @@ This is completely voluntary and should NOT be considered an RSVP page, but it i
 * Glenn Sequeira [@gms](http://twitter.com/gms)
 * Andrew Pouliot [@andpoul](http://twitter.com/andpoul) - Designer/Developer [Darknoon](http://darknoon.com)
 * Erik Beeson [@erikbeeson](http://twitter.com/erikbeeson)
-* (78)
+* Fred Cheng [@fredrocious](http://twitter.com/fredrocious) - Co-founder @ [Simperium](https://simperium.com)
+* (79)
