@@ -14,6 +14,8 @@ Our speaker was Mike Johnston [@mjohn5ton](http://twitter.com/mjohn5ton) - "Core
 
 Slides from the talk are [here](https://github.com/cocoaheads/sanfrancisco/tree/master/Meetings/201206)
 
+Tim Burks [@timburks](http://twitter.com/timburks) also spoke briefly about the Renaissance 2013 conference he is organising here in San Francisco. Some more information [here] (http://renaissance2013.eventbrite.com)
+
 ### Thursday, May 10th
 
 The first meeting of the Cocoaheads/San Francisco was Thursday May 10th from 7:30PM to 9:00PM at the "Haus of Hipstamatic":
