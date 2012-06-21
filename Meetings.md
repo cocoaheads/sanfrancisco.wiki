@@ -8,6 +8,12 @@ If you'd like to speak let me know by editing [[Presenters]] or by contacting me
 
 ## Past Meetings
 
+### Tuesday, June 19th
+
+Our speaker was Mike Johnston [@mjohn5ton](http://twitter.com/mjohn5ton) - "Core Data with iCloud vs [Simperium](http://simperium.com/)"
+
+Slides from the talk are [here](https://github.com/cocoaheads/sanfrancisco/tree/master/Meetings/201206)
+
 ### Thursday, May 10th
 
 The first meeting of the Cocoaheads/San Francisco was Thursday May 10th from 7:30PM to 9:00PM at the "Haus of Hipstamatic":
