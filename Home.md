@@ -4,9 +4,9 @@ See [cocoaheads.org](http://cocoaheads.org) for information about the cocoaheads
 
 ## Next Meeting
 
-The next meeting is **Tuesday June 19th at 7:30PM** at the Hipstamatic offices. [Hipstamatic, 74 Langton St, San Francisco, CA, 94103](http://maps.google.com/maps?f=q&q=74+Langton+St,+San+Francisco,+CA+94103+USA&ie=UTF8&om=1). This is _not_ on the usual schedule due to conflicts with WWDC.
+The next meeting is **Thursday July 12th at 7:30PM** at the Hipstamatic offices. [Hipstamatic, 74 Langton St, San Francisco, CA, 94103](http://maps.google.com/maps?f=q&q=74+Langton+St,+San+Francisco,+CA+94103+USA&ie=UTF8&om=1). (This is now back on our usual schedule)
 
-Our speaker will be Mike Johnston [@mjohn5ton](http://twitter.com/mjohn5ton) - "Core Data with iCloud vs [Simperium](http://simperium.com/)"
+Our speaker will be announced soon.
 
 ## Main Pages
 
