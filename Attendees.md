@@ -81,4 +81,5 @@ This is completely voluntary and should NOT be considered an RSVP page, but it i
 * Andrew Pouliot [@andpoul](http://twitter.com/andpoul) - Designer/Developer [Darknoon](http://darknoon.com)
 * Erik Beeson [@erikbeeson](http://twitter.com/erikbeeson)
 * Fred Cheng [@fredrocious](http://twitter.com/fredrocious) - Co-founder @ [Simperium](https://simperium.com)
+* Bruno Bowden [@brunobowden](http://twitter.com/brunobowden) - Google Earth / Gmail
 * (79)
