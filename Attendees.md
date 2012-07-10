@@ -84,4 +84,5 @@ This is completely voluntary and should NOT be considered an RSVP page, but it i
 * Bruno Bowden [@brunobowden](http://twitter.com/brunobowden) - Google Earth / Gmail
 * Francis Pedraza[@francispedraza](http://twitter.com/francispedraza) - Co-founder @ [Everest](http://evr.st)
 * Victor Mathieux [@victormathieux](http://twitter.com/victormathieux) - Designer / Co-founder @ [Everest](http://evr.st)
-* (80)
+* Chuck Soper [@ChuckSoper](http://twitter.com/ChuckSoper) - iOS & Mac developer [VelaDG](http://veladg.com)
+* (83)
