@@ -85,5 +85,5 @@ This is completely voluntary and should NOT be considered an RSVP page, but it i
 * Francis Pedraza[@francispedraza](http://twitter.com/francispedraza) - Co-founder @ [Everest](http://evr.st)
 * Victor Mathieux [@victormathieux](http://twitter.com/victormathieux) - Designer / Co-founder @ [Everest](http://evr.st)
 * Chuck Soper [@ChuckSoper](http://twitter.com/ChuckSoper) - iOS & Mac developer [VelaDG](http://veladg.com)
-* Shane Vitarana - [@shanev](http://twitter.com/shanev)
+* Shane Vitarana [@shanev](http://twitter.com/shanev)
 * (84)
