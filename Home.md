@@ -6,7 +6,7 @@ See [cocoaheads.org](http://cocoaheads.org) for information about the cocoaheads
 
 The next meeting is **Thursday July 12th at 7:30PM** at the Hipstamatic offices. [Hipstamatic, 74 Langton St, San Francisco, CA, 94103](http://maps.google.com/maps?f=q&q=74+Langton+St,+San+Francisco,+CA+94103+USA&ie=UTF8&om=1). (This is now back on our usual schedule)
 
-Our speaker is Anne Halsall ([@annekate](http://twitter.com/annekate)) of [Quora](http://quora.com/) who will be speaking about "In Defense of UIWebView" ("Concrete tips & tricks for better use of webviews in iOS apps").
+Our speaker is Anne Halsall ([@annekate](http://twitter.com/annekate)) of [Quora](http://quora.com/) who will be talking about the effective use of UIWebView and web technologies in hybrid iOS apps.
 
 ## Main Pages
 
