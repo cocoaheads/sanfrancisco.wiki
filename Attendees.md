@@ -86,5 +86,5 @@ This is completely voluntary and should NOT be considered an RSVP page, but it i
 * Victor Mathieux [@victormathieux](http://twitter.com/victormathieux) - Designer / Co-founder @ [Everest](http://evr.st)
 * Chuck Soper [@ChuckSoper](http://twitter.com/ChuckSoper) - iOS & Mac developer [VelaDG](http://veladg.com)
 * Shane Vitarana [@shanev](http://twitter.com/shanev)
-* Aleksey Novicov [@alekseyn](http://twitter.com/alekseyn) - iOS Developer, Yodel Code
+* Aleksey Novicov [@alekseyn](http://twitter.com/alekseyn) - iOS Developer, [Yodel Code](http://www.yodelcode.com)
 * (85)
