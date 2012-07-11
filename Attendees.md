@@ -87,4 +87,5 @@ This is completely voluntary and should NOT be considered an RSVP page, but it i
 * Chuck Soper [@ChuckSoper](http://twitter.com/ChuckSoper) - iOS & Mac developer [VelaDG](http://veladg.com)
 * Shane Vitarana [@shanev](http://twitter.com/shanev)
 * Aleksey Novicov [@alekseyn](http://twitter.com/alekseyn) - iOS Developer, [Yodel Code](http://www.yodelcode.com)
-* (85)
+* Zach Williams [@zachwill](http://twitter.com/zachwill) — [Code for America 2012 fellow](http://codeforamerica.org)
+* (86)
