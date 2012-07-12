@@ -90,4 +90,5 @@ This is completely voluntary and should NOT be considered an RSVP page, but it i
 * Zach Williams [@zachwill](http://twitter.com/zachwill) — [Code for America 2012 fellow](http://codeforamerica.org)
 * Joel Kraut [@uuultrajoke](http://twitter.com/uuultrajoke) - iOS @ [Mellmo](http://roambi.com) & [Spaceman Labs](http://spacemanlabs.com/)
 * Tony Cosentini [@tonyc](http://twitter.com/tonyc) - Software Engineer @ [MindSnacks](http://mindsnacks.com)
-* (86)
+* Jesse Wolff [@jesse_wolff](http://twitter.com/jesse_wolff) - Freelance iOS Designer/Developer
+* (87)
