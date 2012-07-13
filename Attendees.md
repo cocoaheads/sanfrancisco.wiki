@@ -91,4 +91,5 @@ This is completely voluntary and should NOT be considered an RSVP page, but it i
 * Joel Kraut [@uuultrajoke](http://twitter.com/uuultrajoke) - iOS @ [Mellmo](http://roambi.com) & [Spaceman Labs](http://spacemanlabs.com/)
 * Tony Cosentini [@tonyc](http://twitter.com/tonyc) - Software Engineer @ [MindSnacks](http://mindsnacks.com)
 * Jesse Wolff [@jesse_wolff](http://twitter.com/jesse_wolff) - Freelance iOS Designer/Developer
+* Roderic Campbell [@rodericj](http://twitter.com/rodericj) - iOS Developer at Jawbone
 * (87)
