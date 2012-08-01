@@ -10,7 +10,7 @@ If you'd like to speak let me know by editing [[Presenters]] or by contacting me
 
 ## Thursday, July 12th
 
-Our speaker was Anne Halsall (@annekate) of Quora who will be talking about the effective use of UIWebView and web technologies in hybrid iOS apps.
+Our speaker was Anne Halsall ([@annekate](http://twitter.com/annekate)) of Quora who talked about the effective use of UIWebView and web technologies in hybrid iOS apps. (PDF of her slides: [https://github.com/cocoaheads/sanfrancisco/tree/master/Meetings/201207/AnneHalsall](https://github.com/cocoaheads/sanfrancisco/tree/master/Meetings/201207/AnneHalsall)
 
 ### Tuesday, June 19th
 
