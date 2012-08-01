@@ -4,9 +4,9 @@ See [cocoaheads.org](http://cocoaheads.org) for information about the cocoaheads
 
 ## Next Meeting
 
-The next meeting is **Thursday July 12th at 7:30PM** at the Hipstamatic offices. [Hipstamatic, 74 Langton St, San Francisco, CA, 94103](http://maps.google.com/maps?f=q&q=74+Langton+St,+San+Francisco,+CA+94103+USA&ie=UTF8&om=1). (This is now back on our usual schedule)
+The next meeting is **Thursday July 9th at 7:30PM** at the Hipstamatic offices. [Hipstamatic, 74 Langton St, San Francisco, CA, 94103](http://maps.google.com/maps?f=q&q=74+Langton+St,+San+Francisco,+CA+94103+USA&ie=UTF8&om=1).
 
-Our speaker is Anne Halsall ([@annekate](http://twitter.com/annekate)) of [Quora](http://quora.com/) who will be talking about the effective use of UIWebView and web technologies in hybrid iOS apps.
+Our speaker is Andy Arantis ([@andyarvanitis](https://twitter.com/andyarvanitis)) who will be talking about the [eero programming language](http://eerolanguage.org)
 
 ## Main Pages
 
