@@ -93,4 +93,5 @@ This is completely voluntary and should NOT be considered an RSVP page, but it i
 * Jesse Wolff [@jesse_wolff](http://twitter.com/jesse_wolff) - Freelance iOS Designer/Developer
 * Roderic Campbell [@rodericj](http://twitter.com/rodericj) - iOS Developer at Jawbone
 * Lana Svieta [@LanaSvieta](http://twitter.com/LanaSvieta) - iOS Developer
-* (87)
+* Akshay Shah [@akshayAshah](http://twitter.com/akshayAshah) - iOS Developer @ Trulia
+* (92)
