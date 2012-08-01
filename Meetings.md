@@ -8,6 +8,10 @@ If you'd like to speak let me know by editing [[Presenters]] or by contacting me
 
 ## Past Meetings
 
+## Thursday, July 12th
+
+Our speaker was Anne Halsall (@annekate) of Quora who will be talking about the effective use of UIWebView and web technologies in hybrid iOS apps.
+
 ### Tuesday, June 19th
 
 Our speaker was Mike Johnston [@mjohn5ton](http://twitter.com/mjohn5ton) - "Core Data with iCloud vs [Simperium](http://simperium.com/)"
