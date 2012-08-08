@@ -13,7 +13,7 @@ This is completely voluntary and should NOT be considered an RSVP page, but it i
 * Jason Moore - @jasontm - iOS engineer @ Twitter
 * Mike Cohen - @mike3k - iOS developer @ Bionic Panda Games
 * Brian Dittmer - @bdittmer - iOS engineer @ Quri
-* Christopher Bowns - [@cbowns](http://twitter.com/cbowns) - independent iOS engineer
+* Christopher Bowns - [@cbowns](http://twitter.com/cbowns) - independent iOS developer
 * Justin Williams - @justin - Mac and iOS developer
 * Chris Kau - @chriskau - iOS engineer @ IBM Research
 * Josh Bleecher Snyder - josharian on twitter, gmail, etc. - iOS engineer @ card.io
