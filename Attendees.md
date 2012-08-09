@@ -95,4 +95,5 @@ This is completely voluntary and should NOT be considered an RSVP page, but it i
 * Lana Svieta [@LanaSvieta](http://twitter.com/LanaSvieta) - iOS Developer
 * Akshay Shah [@akshayAshah](http://twitter.com/akshayAshah) - iOS Developer @ Trulia
 * Khang Toh [@khangtoh](http://twitter.com/khangtoh) - iOS Developer @ MogiMe
-* (93)
+* Scott A Garman - [@scottagarman](http://twitter.com/scottagarman) - Mobile Developer
+* (94)
