@@ -97,4 +97,5 @@ This is completely voluntary and should NOT be considered an RSVP page, but it i
 * Khang Toh [@khangtoh](http://twitter.com/khangtoh) - iOS Developer @ MogiMe
 * Scott A Garman - [@scottagarman](http://twitter.com/scottagarman) - Mobile Developer
 * Evadne Wu - [@evadne](http://twitter.com/evadne) - iOS Developer @ [Spear](http://twitter.com/SpearApp)
+* Andrew Lauer Barinov - [@andrewjl88](http://twitter.com/andrewjl88) - iOS & Ruby Developer @ [Spear](http://twitter.com/SpearApp)
 * (95)
