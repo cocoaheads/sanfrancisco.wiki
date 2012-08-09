@@ -96,4 +96,5 @@ This is completely voluntary and should NOT be considered an RSVP page, but it i
 * Akshay Shah [@akshayAshah](http://twitter.com/akshayAshah) - iOS Developer @ Trulia
 * Khang Toh [@khangtoh](http://twitter.com/khangtoh) - iOS Developer @ MogiMe
 * Scott A Garman - [@scottagarman](http://twitter.com/scottagarman) - Mobile Developer
-* (94)
+* Evadne Wu - [@evadne](http://twitter.com/evadne) - iOS Developer @ [Spear](http://twitter.com/SpearApp)
+* (95)
