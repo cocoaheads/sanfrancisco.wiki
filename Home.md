@@ -4,9 +4,7 @@ See [cocoaheads.org](http://cocoaheads.org) for information about the cocoaheads
 
 ## Next Meeting
 
-The next meeting is **Thursday August 9th at 7:30PM** at the Hipstamatic offices. [Hipstamatic, 74 Langton St, San Francisco, CA, 94103](http://maps.google.com/maps?f=q&q=74+Langton+St,+San+Francisco,+CA+94103+USA&ie=UTF8&om=1).
-
-Our speaker is Andy Arvanitis ([@andyarvanitis](https://twitter.com/andyarvanitis)) who will be talking about the [eero programming language](http://eerolanguage.org)
+TDB
 
 ## Main Pages
 
