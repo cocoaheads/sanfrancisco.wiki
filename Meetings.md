@@ -8,6 +8,12 @@ If you'd like to speak let me know by editing [[Presenters]] or by contacting me
 
 ## Past Meetings
 
+## Thursday, August 9th
+
+Our speaker was Andy Arvanitis ([@andyarvanitis](https://twitter.com/andyarvanitis)) who talked about the [eero programming language](http://eerolanguage.org)
+
+(PDF of Andy's slides: https://github.com/cocoaheads/sanfrancisco/tree/master/Meetings/201208)
+
 ## Thursday, July 12th
 
 Our speaker was Anne Halsall ([@annekate](http://twitter.com/annekate)) of Quora who talked about the effective use of UIWebView and web technologies in hybrid iOS apps. (PDF of her slides: [https://github.com/cocoaheads/sanfrancisco/tree/master/Meetings/201207/AnneHalsall](https://github.com/cocoaheads/sanfrancisco/tree/master/Meetings/201207/AnneHalsall)
