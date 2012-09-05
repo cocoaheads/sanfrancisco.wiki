@@ -1,8 +1,10 @@
 If you're interested in presenting at Cocoaheads SF, add yourself to this wiki page with contact info (just a Twitter username is enough) and some information on the topic you want to talk about:
 
-### Current:
+### Previous:
 
 * Mike Johnston [@mjohn5ton](http://twitter.com/mjohn5ton) - "Core Data with iCloud vs Simperium: thoughts, feedback, etc."
+* Anne K. Halsall - @annekate - Building effective hybrid iOS apps using Cocoa + web technologies.
+* Andy Arvanitis - [@andyarvanitis](https://twitter.com/andyarvanitis) - "Eero: Objective-C, Evolved"
 
 ### Upcoming:
 
@@ -10,7 +12,6 @@ If you're interested in presenting at Cocoaheads SF, add yourself to this wiki p
 
 ### Volunteers:
 
-* Anne K. Halsall - @annekate - Building effective hybrid iOS apps using Cocoa + web technologies.
 * Justin Williams - @justin - I dunno yet, but I'll definitely do one.
 * Mattt Thompson - [@mattt](http://twitter.com/mattt) - "What AFNetworking Taught Me About Blocks, NSOperation, GCD, URL Loading, and the Obj-C Runtime"
 * Jason Harris - [@smeger](http://twitter.com/smeger) - "Bluetooth 4 LE and Cool Shizz You Can Do With It"
@@ -19,7 +20,6 @@ If you're interested in presenting at Cocoaheads SF, add yourself to this wiki p
 * Sebastiaan de With - [@sdw](http://twitter.com/sdw) - " UI talk or something"
 * Michelle Sintov - [@msintov](http://twitter.com/msintov) - "The Making of SF Climates"
 * Colin Barrett - [@cbarrett](http://twitter.com/cbarrett) - I'll come up with something dope. Might just be rapping for 45 minutes though.
-* Andy Arvanitis - [@andyarvanitis](https://twitter.com/andyarvanitis) - "Eero: Objective-C, Evolved"
 * Zac Bowling [@zbowling](https://twitter.com/zbowling) - "Rebuilding iOS from scratch. The difficulties of porting and reimplementing ObjC, Foundation, UIKit, and Clang for Android."
 
 ### Past:
