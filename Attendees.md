@@ -98,4 +98,5 @@ This is completely voluntary and should NOT be considered an RSVP page, but it i
 * Scott A Garman - [@scottagarman](http://twitter.com/scottagarman) - Mobile Developer
 * Evadne Wu - [@evadne](http://twitter.com/evadne) - iOS Developer @ [Spear](http://twitter.com/SpearApp)
 * Andrew Lauer Barinov - [@andrewjl88](http://twitter.com/andrewjl88) - iOS & Ruby Developer @ [Spear](http://twitter.com/SpearApp)
-* (95)
+* Bennett Kolasinski - [@bennettk](http://twitter.com/bennettk) - iOS / web developer @ Live Nation Labs
+* (96)
