@@ -9,7 +9,7 @@ The next meeting is Thursday September 12th at 7:30PM at the [Mindsnacks](http:/
 
 
 
-Our speaker is Andy Mroczkowski ([@amrox](http://twitter.com/amrox)) of [Mindsnacks](http://www.mindsnacks.com) who will be talking about the Zinc: "Zinc helps you manage and distribute assets. It draws inspiration from Git, but is designed with mobile clients in mind."
+Our speaker is Andy Mroczkowski ([@amrox](http://twitter.com/amrox)) of [Mindsnacks](http://www.mindsnacks.com) who will be talking about Zinc: "Zinc helps you manage and distribute assets. It draws inspiration from Git, but is designed with mobile clients in mind."
 
 Mike Lewis ([@mikelewis](http://twitter.com/mikelewis)) of [Square](http://square.com) will also give a 5 minute demo of the new [PonyDebugger](http://corner.squareup.com/2012/08/ponydebugger-remote-debugging.html) iOS remote debugging tool.
 
