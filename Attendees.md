@@ -100,4 +100,5 @@ This is completely voluntary and should NOT be considered an RSVP page, but it i
 * Andrew Lauer Barinov - [@andrewjl88](http://twitter.com/andrewjl88) - iOS & Ruby Developer @ [Spear](http://twitter.com/SpearApp)
 * Bennett Kolasinski - [@bennettk](http://twitter.com/bennettk) - iOS / web developer @ Live Nation Labs
 * Kyle Fleming [@garthex](http://twitter.com/garthex) - iOS / Web Developer @ Live Nation Labs
+* Jacob Eiting [@jeiting](http://twitter.com/garthex) - Computer Person
 * (97)
