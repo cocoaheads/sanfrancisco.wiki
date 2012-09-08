@@ -21,6 +21,7 @@ If you're interested in presenting at Cocoaheads SF, add yourself to this wiki p
 * Michelle Sintov - [@msintov](http://twitter.com/msintov) - "The Making of SF Climates"
 * Colin Barrett - [@cbarrett](http://twitter.com/cbarrett) - I'll come up with something dope. Might just be rapping for 45 minutes though.
 * Zac Bowling [@zbowling](https://twitter.com/zbowling) - "Rebuilding iOS from scratch. The difficulties of porting and reimplementing ObjC, Foundation, UIKit, and Clang for Android."
+* Evadne Wu [@evadne](http://twitter.com/evadne) - “Deconstructing custom iOS user interfaces”
 
 ### Past:
 
