@@ -4,7 +4,7 @@ See [cocoaheads.org](http://cocoaheads.org) for information about the cocoaheads
 
 ## Next Meeting
 
-The next meeting is Thursday September 12th at 7:30PM at the [Mindsnacks](http://www.mindsnacks.com) offices: 1479 Folsom St, San Francisco, CA (["down the alley next to Basil Canteen"](https://maps.google.com/maps?q=1479+Folsom+Street,+San+Francisco,+CA&hl=en&ll=37.772011,-122.413747&spn=0.000754,0.000537&sll=37.772097,-122.413749&layer=c&cbp=13,138.39,,0,3.54&cbll=37.772056,-122.413787&hnear=1479+Folsom+St,+San+Francisco,+California+94103&t=h&panoid=PytCgl0tftPVPOiEmYo4LQ&z=21) (Google Streetview))
+The next meeting is Thursday September 13th at 7:30PM at the [Mindsnacks](http://www.mindsnacks.com) offices: 1479 Folsom St, San Francisco, CA (["down the alley next to Basil Canteen"](https://maps.google.com/maps?q=1479+Folsom+Street,+San+Francisco,+CA&hl=en&ll=37.772011,-122.413747&spn=0.000754,0.000537&sll=37.772097,-122.413749&layer=c&cbp=13,138.39,,0,3.54&cbll=37.772056,-122.413787&hnear=1479+Folsom+St,+San+Francisco,+California+94103&t=h&panoid=PytCgl0tftPVPOiEmYo4LQ&z=21) (Google Streetview))
 
 
 
