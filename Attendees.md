@@ -104,3 +104,4 @@ This is completely voluntary and should NOT be considered an RSVP page, but it i
 * Alex Chugunov [@alexchugunov](http://twitter.com/alexchugunov) - iOS Developer @ [Telly](http://telly.com)
 * (98)
 * Ben Bloch [@benbinary](http://twitter.com/benbinary) - iOS Engineer at Weebly
+* Héctor Ramos [@hectorramos](http://twitter.com/hectorramos) - iOS, [Parse](https://parse.com)
