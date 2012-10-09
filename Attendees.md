@@ -52,7 +52,7 @@ This is completely voluntary and should NOT be considered an RSVP page, but it i
 * John Fox [@djembe](http://twitter.com/djembe) - Mac/iOS freelance developer, creator of MemoryMiner http://memoryminer.com
 * James Graham [@jamgraham](http://twitter.com/jamgraham) - iOS and Rails Engineer @ Breezy
 * Richard Heard [@heardrwt](http://twitter.com/heardrwt) - iOS @ Batch
-* Matt Matteson [@mattmatt](http://twitter.com/mattmatt) - iOS @ Path
+* Matt Matteson [@mattmatt](http://twitter.com/mattmatt) - iOS @ Lift
 * Steve Derico [@stevederico](http://twitter.com/stevederico) iOS @ Bixby Apps
 * Sam Clay [@samuelclay](http://twitter.com/samuelclay) - iOS/Founder @ NewsBlur
 * Steven Ramkumar [@steveram](http://twitter.com/steveram) - iOS @ Snapguide
