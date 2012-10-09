@@ -8,6 +8,16 @@ If you'd like to speak let me know by editing [[Presenters]] or by contacting me
 
 ## Past Meetings
 
+******
+
+The last meeting was Thursday September 13th at 7:30PM at the Mindsnacks offices
+
+Our speaker was Andy Mroczkowski (@amrox) of Mindsnacks who talked about Zinc: "Zinc helps you manage and distribute assets. It draws inspiration from Git, but is designed with mobile clients in mind."
+
+Mike Lewis (@mikelewis) of Square also gave a 5 minute demo of the new PonyDebugger iOS remote debugging tool.
+
+*******
+
 ## Thursday, August 9th
 
 Our speaker was Andy Arvanitis ([@andyarvanitis](https://twitter.com/andyarvanitis)) who talked about the [eero programming language](http://eerolanguage.org)
