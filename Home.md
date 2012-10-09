@@ -8,7 +8,7 @@ The next meeting is Thursday October 11th at 7:30PM at the [Mindsnacks](http://w
 
 Our speaker is Mattt Thompson ([@mattt](http://twitter.com/mattt)):
 
-Syncing Core Data with Webservices using AFIncrementalStore
+**Syncing Core Data with Webservices using [AFIncrementalStore](https://github.com/AFNetworking/AFIncrementalStore)**
 
 Second to views, networking is the hardest part of iOS programming. And it's several orders of magnitude more difficult if you plan to persist a local copy of the data in Core Data, and keep it in sync with the server. Nevermind the tricky theoretical issues of local cache invalidation and conflict resolution, it's hard enough to get Core Data set up in the first place! At least all of this was true before AFInrementalStore came around. Come learn how AFIncrementalStore works, and in doing so, get a deep dive into Core Data itself.
 
