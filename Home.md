@@ -4,14 +4,14 @@ See [cocoaheads.org](http://cocoaheads.org) for information about the cocoaheads
 
 ## Next Meeting
 
-The next meeting is Thursday September 13th at 7:30PM at the [Mindsnacks](http://www.mindsnacks.com) offices: 1479 Folsom St, San Francisco, CA (["down the alley next to Basil Canteen"](https://maps.google.com/maps?q=1479+Folsom+Street,+San+Francisco,+CA&hl=en&ll=37.772011,-122.413747&spn=0.000754,0.000537&sll=37.772097,-122.413749&layer=c&cbp=13,138.39,,0,3.54&cbll=37.772056,-122.413787&hnear=1479+Folsom+St,+San+Francisco,+California+94103&t=h&panoid=PytCgl0tftPVPOiEmYo4LQ&z=21) (Google Streetview))
+The next meeting is Thursday October 11th at 7:30PM at the [Mindsnacks](http://www.mindsnacks.com) offices: 1479 Folsom St, San Francisco, CA (["down the alley next to Basil Canteen"](https://maps.google.com/maps?q=1479+Folsom+Street,+San+Francisco,+CA&hl=en&ll=37.772011,-122.413747&spn=0.000754,0.000537&sll=37.772097,-122.413749&layer=c&cbp=13,138.39,,0,3.54&cbll=37.772056,-122.413787&hnear=1479+Folsom+St,+San+Francisco,+California+94103&t=h&panoid=PytCgl0tftPVPOiEmYo4LQ&z=21) (Google Streetview))
 
+Our speaker is Mattt Thompson ([@mattt](http://twitter.com/mattt)):
 
+Syncing Core Data with Webservices using AFIncrementalStore
 
+Second to views, networking is the hardest part of iOS programming. And it's several orders of magnitude more difficult if you plan to persist a local copy of the data in Core Data, and keep it in sync with the server. Nevermind the tricky theoretical issues of local cache invalidation and conflict resolution, it's hard enough to get Core Data set up in the first place! At least all of this was true before AFInrementalStore came around. Come learn how AFIncrementalStore works, and in doing so, get a deep dive into Core Data itself.
 
-Our speaker is Andy Mroczkowski ([@amrox](http://twitter.com/amrox)) of [Mindsnacks](http://www.mindsnacks.com) who will be talking about Zinc: "Zinc helps you manage and distribute assets. It draws inspiration from Git, but is designed with mobile clients in mind."
-
-Mike Lewis ([@mikelewis](http://twitter.com/mikelewis)) of [Square](http://square.com) will also give a 5 minute demo of the new [PonyDebugger](http://corner.squareup.com/2012/08/ponydebugger-remote-debugging.html) iOS remote debugging tool.
 
 ## Main Pages
 
