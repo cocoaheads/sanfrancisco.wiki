@@ -106,6 +106,7 @@ This is completely voluntary and should NOT be considered an RSVP page, but it i
 * (98)
 * Ben Bloch [@benbinary](http://twitter.com/benbinary) - iOS Engineer at Weebly
 * Héctor Ramos [@hectorramos](http://twitter.com/hectorramos) - iOS, [Parse](https://parse.com)
+* Bryan Klimt [@bklimt](http://twitter.com/bklimt) - iOS, [Parse](https://parse.com)
 * Philip Messlehner [@messphilip](http://twitter.com/messphilip) - iOS Developer, [NOUSguide](http://www.nousguide.com)
 * Ray Lillywhite [@raylillywhite](http://twitter.com/raylillywhite) - iOS Developer, [HotelTonight](http://www.hoteltonight.com)
 * Patrick Evans [@patrickdanger](http://twitter.com/patrickdanger) - Designer, [HotelTonight](http://www.hoteltonight.com)
