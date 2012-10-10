@@ -110,4 +110,4 @@ This is completely voluntary and should NOT be considered an RSVP page, but it i
 * Ray Lillywhite [@raylillywhite](http://twitter.com/raylillywhite) - iOS Developer, [HotelTonight](http://www.hoteltonight.com)
 * Patrick Evans [@patrickdanger](http://twitter.com/patrickdanger) - Designer, [HotelTonight](http://www.hoteltonight.com)
 * Jonathan Sibley [@jonsibley](http://twitter.com/jonsibley) - iOS Developer, [HotelTonight](http://www.hoteltonight.com)
-* Travis Groneman [@travisgroneman] - iOS Developer at YumDom - http://yumdom.com
+* Travis Groneman [@travisgroneman](http://twitter.com/travisgroneman) - iOS Developer, [YumDom](http://yumdom.com)
