@@ -113,3 +113,4 @@ This is completely voluntary and should NOT be considered an RSVP page, but it i
 * Jonathan Sibley [@jonsibley](http://twitter.com/jonsibley) - iOS Developer, [HotelTonight](http://www.hoteltonight.com)
 * Travis Groneman [@travisgroneman](http://twitter.com/travisgroneman) - iOS Developer, [YumDom](http://yumdom.com)
 * Andrew Sliwinski [@thisandagain](http://twitter.com/thisandagain) - iOS/Co-founder, [DIY](https://diy.org)
+* Farhad Noorzay [@farhadnoorzay](https://twitter.com/farhadnoorzay) - Lead iOS Engineer @ Pulse
