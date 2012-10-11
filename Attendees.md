@@ -114,3 +114,4 @@ This is completely voluntary and should NOT be considered an RSVP page, but it i
 * Travis Groneman [@travisgroneman](http://twitter.com/travisgroneman) - iOS Developer, [YumDom](http://yumdom.com)
 * Andrew Sliwinski [@thisandagain](http://twitter.com/thisandagain) - iOS/Co-founder, [DIY](https://diy.org)
 * Farhad Noorzay [@farhadnoorzay](https://twitter.com/farhadnoorzay) - Lead iOS Engineer @ Pulse
+* Michele Titolo [@micheletitolo](https://twitter.com/micheletitolo) - Senior Mobile Engineer, [Prolific Interactive](http://prolificinteractive.com)
