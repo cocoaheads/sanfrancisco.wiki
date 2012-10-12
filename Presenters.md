@@ -8,7 +8,7 @@ If you're interested in presenting at Cocoaheads SF, add yourself to this wiki p
 
 ### Upcoming:
 
-* Pete Hodgson [@ph1](http://twitter.com/ph1) - "Automated Acceptance Tests for iOS"
+* Your name here!
 
 ### Volunteers:
 
@@ -22,6 +22,7 @@ If you're interested in presenting at Cocoaheads SF, add yourself to this wiki p
 * Colin Barrett - [@cbarrett](http://twitter.com/cbarrett) - I'll come up with something dope. Might just be rapping for 45 minutes though.
 * Zac Bowling [@zbowling](https://twitter.com/zbowling) - "Rebuilding iOS from scratch. The difficulties of porting and reimplementing ObjC, Foundation, UIKit, and Clang for Android."
 * Evadne Wu [@evadne](http://twitter.com/evadne) - “Deconstructing custom iOS user interfaces”
+* Pete Hodgson [@ph1](http://twitter.com/ph1) - "Automated Acceptance Tests for iOS"
 
 ### Past:
 
