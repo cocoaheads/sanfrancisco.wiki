@@ -8,7 +8,7 @@ If you're interested in presenting at Cocoaheads SF, add yourself to this wiki p
 
 ### Upcoming:
 
-* Your name here!
+* Pete Hodgson [@ph1](http://twitter.com/ph1) - "Automated Acceptance Tests for iOS"
 
 ### Volunteers:
 
