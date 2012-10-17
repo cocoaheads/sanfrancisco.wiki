@@ -117,3 +117,4 @@ This is completely voluntary and should NOT be considered an RSVP page, but it i
 * Michele Titolo [@micheletitolo](https://twitter.com/micheletitolo) - Senior Mobile Engineer, [Prolific Interactive](http://prolificinteractive.com)
 * Christine Yen [@cyen](http://twitter.com/cyen) - Engineer, [Parse](https://parse.com)
 * Noah Witherspoon [@mahalis](http://twitter.com/mahalis) - iOS, currently Zynga, soon Apple
+* Bill So [@billibala](http://twitter.com/billibala) - indie Mac dev, [Headnix](http://headnix.com), iOS dev day-time at [Delight.io](http://delight.io)
