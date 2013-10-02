@@ -119,4 +119,3 @@ This is completely voluntary and should NOT be considered an RSVP page, but it i
 * Noah Witherspoon [@mahalis](http://twitter.com/mahalis) - iOS, currently Zynga, soon Apple
 * Bill So [@billibala](http://twitter.com/billibala) - indie Mac dev, [Headnix](http://headnix.com), iOS dev day-time at [Delight.io](http://delight.io)
 * Ankit Gupta [@gankit](http://twitter.com/gankit) - Co Founder and iOS Dev @ Pulse
-* Eduardo Fonseca [@ebf](http://twitter.com/ebf) - Entrepreneur and Mobile Engineer @ FortyTwo Inc
