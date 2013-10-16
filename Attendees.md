@@ -120,4 +120,4 @@ This is completely voluntary and should NOT be considered an RSVP page, but it i
 * Bill So [@billibala](http://twitter.com/billibala) - indie Mac dev, [Headnix](http://headnix.com), iOS dev day-time at [Delight.io](http://delight.io)
 * Ankit Gupta [@gankit](http://twitter.com/gankit) - Co Founder and iOS Dev @ Pulse
 * Charles Choi [@cy_choi](http://twitter.com/cy_choi) - Senior Engineer @ [Tile](http://thetileapp.com)
-
+* Fabien Legoupillot [@LFabien](http://twitter.com/LFabien) - iOS Engineer @ [TaskRabbit](http://www.taskrabbit.com)
