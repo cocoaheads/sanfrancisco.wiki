@@ -2,6 +2,7 @@ If you're interested in attending Cocoaheads add yourself to this wiki page, wit
 
 This is completely voluntary and should NOT be considered an RSVP page, but it is handy to keep track of attendees.
 
+* Benjamin Encz - iOS Developer @ MakeGamesWithUs
 * Dustin Dettmer - Lead developer at Dustin & Dustin
 * Jonathan Wight - [@schwa](http://twitter.com/schwa) - initial organiser of this chapter, [toxicsoftware.com](http://toxicsoftware.com/)
 * Colin Barrett - @cbarrett - NSCoder Night SF organizer
