@@ -73,7 +73,6 @@ This is completely voluntary and should NOT be considered an RSVP page, but it i
 * Peter Boctor [@boctor](http://twitter.com/boctor) - iOS @ [Zaarly](http://zaarly.com)
 * Joseph Stein [@josephstein](http://twitter.com/josephstein) - iOS @ [DoubleDutch](http://doubledutch.me)
 * Jonathan Sterling [@jonsterling](http://twitter.com/jonsterling) - iOS developer @ [Yardsale](http://www.getyardsale.com/)
-* Bill Williams [@asmallteapot](http://twitter.com/asmallteapot) - iOS developer @ [Velos Mobile](http://velosmobile.com/)
 * Todd Huss [@thuss](http://twitter.com/thuss) - iOS/Co-founder @ [Two Bit Labs](http://twobitlabs.com)
 * Michael Critz [@mike_critz](http://twitter.com/mike_critz) - UI Designer for Web & Mobile
 * Michael Simmons [@macguitar](http://twitter.com/macguitar)
